@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.tooling/
+playwright-report/
+test-results/
+.env*
+*.log
+*.tgz
+情绪天气备份-*.json
+情绪天气原始数据-*.json
+*.local
