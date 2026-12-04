@@ -25,12 +25,12 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - name: Package verified site
-        if: github.event_name == 'workflow_dispatch' && github.ref_name == github.event.repository.default_branch
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   publish:
-    if: github.event_name == 'workflow_dispatch' && github.ref_name == github.event.repository.default_branch
+    if: github.event_name == 'workflow_dispatch'
     needs: verify
     runs-on: ubuntu-latest
     permissions:
